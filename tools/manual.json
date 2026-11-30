@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — dane za listopad 2026, stan 27.11.2026 · Trade-in: CRM Klienci — stan 27.11.2026 · Grafik: arkusz GRAFIK — stan 27.11.2026, listopad odczytany (test niedziel OK); zakładki „Grafik grudzień” brak, miesiąc pusty",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — dane za listopad 2026, stan 30.11.2026 · Trade-in: CRM Klienci — stan 30.11.2026 · Grafik: arkusz GRAFIK — stan 30.11.2026, listopad odczytany (test niedziel OK); zakładki „Grafik grudzień” brak, miesiąc pusty",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -16,20 +16,20 @@
   {
    "name": "Anita",
    "trade_in": 0,
-   "oferty": 62,
-   "klienci": 54,
-   "zamowienia": 11,
-   "wydania": 15,
-   "traffic": 34,
-   "opinie": 4,
+   "oferty": 65,
+   "klienci": 56,
+   "zamowienia": 12,
+   "wydania": 16,
+   "traffic": 35,
+   "opinie": 5,
    "flota": false
   },
   {
    "name": "Konrad",
    "trade_in": 0,
-   "oferty": 71,
-   "klienci": 44,
-   "zamowienia": 21,
+   "oferty": 75,
+   "klienci": 47,
+   "zamowienia": 22,
    "wydania": 10,
    "traffic": 27,
    "opinie": 1,
@@ -42,48 +42,48 @@
    "klienci": 49,
    "zamowienia": 29,
    "wydania": 5,
-   "traffic": 25,
-   "opinie": 1,
+   "traffic": 27,
+   "opinie": 3,
    "flota": false
   },
   {
    "name": "Kacper",
    "trade_in": 5,
    "oferty": 59,
-   "klienci": 30,
-   "zamowienia": 7,
-   "wydania": 6,
-   "traffic": 15,
-   "opinie": 1,
+   "klienci": 31,
+   "zamowienia": 8,
+   "wydania": 7,
+   "traffic": 18,
+   "opinie": 4,
    "flota": false
   },
   {
    "name": "Fabian",
    "trade_in": 2,
-   "oferty": 55,
-   "klienci": 57,
+   "oferty": 61,
+   "klienci": 63,
    "zamowienia": 14,
-   "wydania": 3,
-   "traffic": 25,
-   "opinie": 0,
+   "wydania": 5,
+   "traffic": 27,
+   "opinie": 1,
    "flota": false
   },
   {
    "name": "Małgorzata",
    "trade_in": 4,
-   "oferty": 118,
-   "klienci": 96,
+   "oferty": 124,
+   "klienci": 100,
    "zamowienia": 12,
-   "wydania": 7,
-   "traffic": 26,
-   "opinie": 2,
+   "wydania": 10,
+   "traffic": 30,
+   "opinie": 3,
    "flota": false
   },
   {
    "name": "Magdalena",
    "trade_in": 0,
-   "oferty": 42,
-   "klienci": 14,
+   "oferty": 46,
+   "klienci": 17,
    "zamowienia": 3,
    "wydania": 8,
    "traffic": 5,
@@ -93,9 +93,9 @@
   {
    "name": "Patryk",
    "trade_in": 0,
-   "oferty": 65,
-   "klienci": 35,
-   "zamowienia": 5,
+   "oferty": 72,
+   "klienci": 40,
+   "zamowienia": 6,
    "wydania": 2,
    "traffic": 2,
    "opinie": 0,
@@ -129,7 +129,7 @@
    21,
    28,
    32,
-   0,
+   30,
    0,
    0,
    0,
@@ -162,7 +162,7 @@
    18,
    21,
    22,
-   0,
+   24,
    0,
    0,
    0,
@@ -196,8 +196,8 @@
    21,
    5,
    14,
-   1,
-   0,
+   4,
+   9,
    0,
    0,
    0
@@ -205,6 +205,54 @@
  },
  "opinie_poprzedni_raport": "24.11.2026",
  "opinie": [
+  {
+   "data": "29.11.2026",
+   "nazwa": "ANIAMAREK",
+   "handlowiec": "Fabian",
+   "tresc": "Od dzisiaj jesteśmy właścicielami nowiutkiego TIGUANA. Chcielibyśmy bardzo podziękować panu Fabianowi za doskonały kontakt od momentu zapytania o ofertę, aż po odbiór samochodu. Doradził, wyszukał najlepszą ofertę dopasowaną do naszych potrzeb, zawsze odebrał połączenia od nas lub odzwonił. Polecamy pana Fabiana za profesjonalizm jak również całą Gazda Group Katowice."
+  },
+  {
+   "data": "28.11.2026",
+   "nazwa": "DAWID W.",
+   "handlowiec": "Oskar",
+   "tresc": "Miesiąc temu odebraliśmy już drugi samochód zakupiony w salonie Volkswagen Gazda Group w Katowicach i po raz kolejny jesteśmy bardzo zadowoleni z całego procesu zakupu. Tym razem, z polecenia znajomego, trafiliśmy do Pana Oskara i był to strzał w dziesiątkę! Obsługa od A do Z na najwyższym poziomie, pełen profesjonalizm, wiedza, zaangażowanie i indywidualne podejście do klienta. Pan Oskar potrafi odpowiedzieć na każde pytanie, a przy tym wszystko dokładnie wyjaśnić i rozwiać wszelkie wątpliwości. Co więcej, podczas naszego zakupu również teściowie zdecydowali się na zakup samochodu. Wystarczył krótki e-mail z konkretnymi wymaganiami dotyczącymi wyposażenia, a Pan Oskar od razu zajął się poszukiwaniem odpowiedniego auta. Już po jednym dniu oczekiwania zadzwonił z informacją, że znalazł idealnego T-Crossa. Na szczególne wyróżnienie zasługuje również atmosfera panująca w salonie. Od samego wejścia człowiek czuje się mile widziany. Kawa, herbata, woda i przede wszystkim życzliwość pracowników, tutaj nie trzeba się o nic upominać, ponieważ troska o klienta jest czymś naturalnym. Uważamy, że wiele salonów samochodowych powinno brać przykład z Volkswagen Gazda Group w Katowicach. Tak wysoki standard obsługi, profesjonalizm i podejście do klienta naprawdę robią różnicę. Serdecznie polecamy salon, a Panu Oskarowi dziękujemy za świetną współpracę i pełne zaangażowanie. Jeśli kolejny Volkswagen, to zdecydowanie tylko w Gazda Group oczywiście u Pana Oskara."
+  },
+  {
+   "data": "28.11.2026",
+   "nazwa": "KINGA C.",
+   "handlowiec": "Kacper",
+   "tresc": "Z pełnym przekonaniem polecamy ten salon samochodowy! Zakup nowego auta przebiegł sprawnie, profesjonalnie i w bardzo miłej atmosferze. Od pierwszego kontaktu mogliśmy liczyć na fachową obsługę, życzliwe podejście oraz pełne zaangażowanie Pana Kacpra. Wszystkie kwestie zostały szczegółowo wyjaśnione, a cały proces zakupu przebiegł bezproblemowo i zgodnie z ustaleniami. Szczególne podziękowania za profesjonalizm, cierpliwość i indywidualne podejście do klienta. Odbiór nowego samochodu był czystą przyjemnością! Salon VW Gazda Group zdecydowanie godny polecenia!"
+  },
+  {
+   "data": "28.11.2026",
+   "nazwa": "ALICJA S.",
+   "handlowiec": "Oskar",
+   "tresc": "Kupiliśmy samochód w Gazda Group Katowice mieli bardzo profesjonalny i szybki kontakt z klientem, mimo dużej odległości załatwiliśmy wszystko sprawnie na najwyższym poziomie. Ceny również mają konkurencyjne do innych salonów."
+  },
+  {
+   "data": "27.11.2026",
+   "nazwa": "DAWID M.",
+   "handlowiec": "Anita",
+   "tresc": "Miałem niesamowitą przyjemność realizować zamówienie mojej wymarzonej konfiguracji Golfa R Variant w salonie VW Gazda. Nad całością przedsięwzięcia czuwała i działała Anita."
+  },
+  {
+   "data": "26.11.2026",
+   "nazwa": "NATALIA P.",
+   "handlowiec": "Kacper",
+   "tresc": "Bardzo miła i profesjonalna obsługa! Pan Kacper wykazał się dużym zaangażowaniem, życzliwością i świetnym podejściem do klienta. Czuliśmy się bardzo swobodnie jednocześnie zachowując pełen profesjonalizm. Wszystko zostało jasno i sprawnie załatwione, a cały proces zakupu samochodu przebiegł ekspresowo. Widać, że Pan zna się na swojej pracy i lubi to co robi. Zdecydowanie polecam i dziękuję za pomoc! 😊"
+  },
+  {
+   "data": "26.11.2026",
+   "nazwa": "MICHAŁ N.",
+   "handlowiec": "Kacper",
+   "tresc": "Serdecznie polecam sprzedawcę Pana Kacpra! Sprzedawca rzetelny. Skonfigurował samochód pod klienta ze stworzeniem bardzo atrakcyjnej oferty finansowania. Brałem pod uwagę samochody również marek konkurencyjnych jednak po rozmowie z Panem Kacprem, który stworzył idealną ofertę pod moją osobę wybrałem markę VW. Polecam Pana Kacpra z czystym sumieniem."
+  },
+  {
+   "data": "26.11.2026",
+   "nazwa": "BARTOSZ Z.",
+   "handlowiec": "Małgorzata",
+   "tresc": "Chciałem podziękować Pani Małgorzacie za bardzo miłe i profesjonalne poprowadzenie procesu wynajmu samochodu. Atmosfera jaką wprowadziła, zachęciła do polecenia Panstwa firmy kolejnym klientom."
+  },
   {
    "data": "25.11.2026",
    "nazwa": "KUBA A.",
@@ -1133,7 +1181,7 @@
  "trade_in_crm": {
   "miesiac": "2026-11",
   "biezacy": {
-   "total_leads": 147,
+   "total_leads": 151,
    "ranking": [
     {
      "name": "Kacper",
@@ -1195,7 +1243,7 @@
      "data": "13.10.2026",
      "klient": "A.B.",
      "pojazd": "Seat Arona",
-     "vin": "-",
+     "vin": "LR074969",
      "handlowiec": "Fabian"
     }
    ]
