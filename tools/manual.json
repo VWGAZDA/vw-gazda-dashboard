@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — dane za listopad 2026, stan 01.12.2026 · Trade-in: CRM Klienci — stan 01.12.2026 · Grafik: arkusz GRAFIK — stan 01.12.2026, listopad i grudzień odczytane (test niedziel OK)",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — listopad 2026 domknięty na 30.11 (arkusz w trakcie przełączania na grudzień), stan 02.12.2026 · Trade-in: CRM Klienci — stan 02.12.2026 · Grafik: arkusz GRAFIK — stan 02.12.2026, listopad i grudzień odczytane (test niedziel OK)",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -16,10 +16,10 @@
   {
    "name": "Anita",
    "trade_in": 0,
-   "oferty": 66,
-   "klienci": 57,
-   "zamowienia": 13,
-   "wydania": 17,
+   "oferty": 69,
+   "klienci": 62,
+   "zamowienia": 15,
+   "wydania": 18,
    "traffic": 38,
    "opinie": 5,
    "flota": false
@@ -38,21 +38,21 @@
   {
    "name": "Oskar",
    "trade_in": 0,
-   "oferty": 54,
-   "klienci": 51,
-   "zamowienia": 29,
+   "oferty": 57,
+   "klienci": 54,
+   "zamowienia": 30,
    "wydania": 5,
    "traffic": 30,
-   "opinie": 3,
+   "opinie": 4,
    "flota": false
   },
   {
    "name": "Kacper",
    "trade_in": 5,
-   "oferty": 63,
-   "klienci": 36,
-   "zamowienia": 8,
-   "wydania": 9,
+   "oferty": 66,
+   "klienci": 41,
+   "zamowienia": 10,
+   "wydania": 11,
    "traffic": 20,
    "opinie": 4,
    "flota": false
@@ -71,19 +71,19 @@
   {
    "name": "Małgorzata",
    "trade_in": 5,
-   "oferty": 129,
-   "klienci": 105,
-   "zamowienia": 14,
+   "oferty": 135,
+   "klienci": 110,
+   "zamowienia": 15,
    "wydania": 11,
    "traffic": 34,
-   "opinie": 3,
+   "opinie": 4,
    "flota": false
   },
   {
    "name": "Magdalena",
    "trade_in": 0,
-   "oferty": 48,
-   "klienci": 18,
+   "oferty": 52,
+   "klienci": 22,
    "zamowienia": 3,
    "wydania": 8,
    "traffic": 5,
@@ -93,8 +93,8 @@
   {
    "name": "Patryk",
    "trade_in": 0,
-   "oferty": 72,
-   "klienci": 40,
+   "oferty": 79,
+   "klienci": 43,
    "zamowienia": 7,
    "wydania": 2,
    "traffic": 2,
@@ -133,7 +133,7 @@
    10,
    9,
    0,
-   0,
+   26,
    0
   ],
   "klienci": [
@@ -166,7 +166,7 @@
    11,
    6,
    0,
-   0,
+   25,
    0
   ],
   "traffic": [
@@ -203,8 +203,32 @@
    0
   ]
  },
- "opinie_poprzedni_raport": "26.11.2026",
+ "opinie_poprzedni_raport": "29.11.2026",
  "opinie": [
+  {
+   "data": "01.12.2026",
+   "nazwa": "MADZIA S.",
+   "handlowiec": "Kacper",
+   "tresc": "Serdecznie polecam ten salon , a szczególnie Pana Kacpra . Profesjonalizm , fachowość i szybkość załatwienia tematu absolutnie na najwyższym poziomie 👍👍👍"
+  },
+  {
+   "data": "01.12.2026",
+   "nazwa": "ARTUR L.",
+   "handlowiec": "Fabian",
+   "tresc": "Doskonała obsługa. Wielkie podziękowania dla Pana Fabiana. Polecam!"
+  },
+  {
+   "data": "30.11.2026",
+   "nazwa": "NIKOLA O.",
+   "handlowiec": "Małgorzata",
+   "tresc": "Pani Małgorzata to zdecydowanie najlepszy handlowiec! Pełen profesjonalizm, zaangażowanie i niezwykle miła obsługa. Serdecznie polecam i dziękuję za tak przyjemną obsługę!"
+  },
+  {
+   "data": "30.11.2026",
+   "nazwa": "ANNA C.",
+   "handlowiec": "Oskar",
+   "tresc": "Chciałabym serdecznie polecić współpracę z Panem Oskarem, który wykazał się pełnym profesjonalizmem, zaangażowaniem i indywidualnym podejściem do klienta. Od samego początku kontakt przebiegał w bardzo miłej atmosferze. Pan Oskar cierpliwie odpowiadał na wszystkie pytania, rozwiewał wątpliwości i służył fachowym doradztwem na każdym etapie zakupu."
+  },
   {
    "data": "29.11.2026",
    "nazwa": "ANIAMAREK",
