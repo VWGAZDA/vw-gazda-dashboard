@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz dopiero uzupełniany (oferty/zamówienia/wydania jeszcze puste), stan 03.12.2026 · Trade-in: CRM Klienci — stan 03.12.2026 · Grafik: arkusz GRAFIK — stan 03.12.2026, grudzień i styczeń 2027 odczytane (test niedziel OK)",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz dopiero uzupełniany (oferty/zamówienia/wydania/opinie jeszcze puste), stan 04.12.2026 · Trade-in: CRM Klienci — stan 04.12.2026 · Grafik: arkusz GRAFIK — stan 04.12.2026, grudzień i styczeń 2027 odczytane (test niedziel OK; styczeń z przesunięciem o 1 kolumnę)",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -20,7 +20,7 @@
    "klienci": 2,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 6,
+   "traffic": 7,
    "opinie": 0,
    "flota": false
   },
@@ -64,7 +64,7 @@
    "klienci": 4,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 3,
+   "traffic": 7,
    "opinie": 0,
    "flota": false
   },
@@ -171,9 +171,9 @@
   ],
   "traffic": [
    22,
-   13,
+   16,
    0,
-   0,
+   2,
    0,
    0,
    0,
@@ -203,7 +203,7 @@
    0
   ]
  },
- "opinie_poprzedni_raport": "30.11.2026",
+ "opinie_poprzedni_raport": "01.12.2026",
  "opinie": [
   {
    "data": "01.12.2026",
@@ -1205,7 +1205,7 @@
  "trade_in_crm": {
   "miesiac": "2026-12",
   "biezacy": {
-   "total_leads": 12,
+   "total_leads": 19,
    "ranking": [],
    "wygrane": []
   },
