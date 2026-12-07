@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz dopiero uzupełniany (oferty/zamówienia/wydania/opinie jeszcze puste), stan 04.12.2026 · Trade-in: CRM Klienci — stan 04.12.2026 · Grafik: arkusz GRAFIK — stan 04.12.2026, grudzień i styczeń 2027 odczytane (test niedziel OK; styczeń z przesunięciem o 1 kolumnę)",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz dopiero uzupełniany (oferty/zamówienia/wydania/opinie nadal puste), stan 07.12.2026 · Trade-in: CRM Klienci — stan 07.12.2026 (ostatni wpis w CRM 04.12.2026) · Grafik: arkusz GRAFIK — stan 07.12.2026, grudzień 2026 i styczeń 2027 odczytane (test niedziel OK) · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -20,7 +20,7 @@
    "klienci": 2,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 7,
+   "traffic": 8,
    "opinie": 0,
    "flota": false
   },
@@ -31,7 +31,7 @@
    "klienci": 0,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 8,
+   "traffic": 10,
    "opinie": 0,
    "flota": false
   },
@@ -42,7 +42,7 @@
    "klienci": 3,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 7,
+   "traffic": 8,
    "opinie": 0,
    "flota": false
   },
@@ -53,7 +53,7 @@
    "klienci": 3,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 5,
+   "traffic": 6,
    "opinie": 0,
    "flota": false
   },
@@ -64,7 +64,7 @@
    "klienci": 4,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 7,
+   "traffic": 9,
    "opinie": 0,
    "flota": false
   },
@@ -86,7 +86,7 @@
    "klienci": 0,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 1,
+   "traffic": 2,
    "opinie": 0,
    "flota": true
   },
@@ -173,7 +173,7 @@
    22,
    16,
    0,
-   2,
+   10,
    0,
    0,
    0,
@@ -203,7 +203,7 @@
    0
   ]
  },
- "opinie_poprzedni_raport": "01.12.2026",
+ "opinie_poprzedni_raport": "03.12.2026",
  "opinie": [
   {
    "data": "01.12.2026",
@@ -1205,7 +1205,7 @@
  "trade_in_crm": {
   "miesiac": "2026-12",
   "biezacy": {
-   "total_leads": 19,
+   "total_leads": 21,
    "ranking": [],
    "wygrane": []
   },
