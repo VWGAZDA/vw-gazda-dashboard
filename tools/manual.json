@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz dopiero uzupełniany (oferty/zamówienia/wydania/opinie nadal puste), stan 07.12.2026 · Trade-in: CRM Klienci — stan 07.12.2026 (ostatni wpis w CRM 04.12.2026) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany (test niedziel OK); styczeń 2027 pusty — w arkuszu nie ma jeszcze zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 08.12.2026 · Trade-in: CRM Klienci — stan 08.12.2026 (30 leadów w grudniu, żaden nie przypisany do ósemki) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -20,8 +20,8 @@
    "klienci": 2,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 8,
-   "opinie": 0,
+   "traffic": 10,
+   "opinie": 1,
    "flota": false
   },
   {
@@ -31,7 +31,7 @@
    "klienci": 0,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 10,
+   "traffic": 12,
    "opinie": 0,
    "flota": false
   },
@@ -42,7 +42,7 @@
    "klienci": 3,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 8,
+   "traffic": 9,
    "opinie": 0,
    "flota": false
   },
@@ -53,8 +53,8 @@
    "klienci": 3,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 6,
-   "opinie": 0,
+   "traffic": 10,
+   "opinie": 2,
    "flota": false
   },
   {
@@ -64,8 +64,8 @@
    "klienci": 4,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 9,
-   "opinie": 0,
+   "traffic": 13,
+   "opinie": 1,
    "flota": false
   },
   {
@@ -76,7 +76,7 @@
    "zamowienia": 0,
    "wydania": 0,
    "traffic": 6,
-   "opinie": 0,
+   "opinie": 1,
    "flota": false
   },
   {
@@ -176,8 +176,8 @@
    10,
    0,
    0,
+   13,
    1,
-   0,
    0,
    0,
    0,
@@ -205,6 +205,24 @@
  },
  "opinie_poprzedni_raport": "03.12.2026",
  "opinie": [
+  {
+   "data": "07.12.2026",
+   "nazwa": "AGATA H.",
+   "handlowiec": "Anita",
+   "tresc": "Serdeczne podziękowania dla Pani Anity- za fachowe doradztwo, pomoc w przejściu procedury zakupowej. Cały proces przebiegł sprawnie i bezstresowo. A na koniec wisienka na torcie. Przepięknie przygotowane wydanie Naszego TRoc."
+  },
+  {
+   "data": "04.12.2026",
+   "nazwa": "JAKUB J.",
+   "handlowiec": "Kacper",
+   "tresc": "Uprzejmość, życzliwość i pełen Profesjonalizm! Tak powinna wyglądać obsługa w każdym salonie! Szczególne podziękowania dla Pana Kacpra, którego polecam każdemu kupującemu samochód!!! 👍"
+  },
+  {
+   "data": "03.12.2026",
+   "nazwa": "MAREK S.",
+   "handlowiec": "Małgorzata",
+   "tresc": "przez kilka tygodni szukałem najlepszej oferty na nowego Golfa wśród dealerów na Podkarpaciu, w Małopolsce i na Górnym Śląsku – ostatecznie najlepszą propozycję otrzymałem w salonie Gazda VW w Katowicach. Od samego początku byłem pod wrażeniem profesjonalnej, kompleksowej obsługi oraz niezwykłego zaangażowania ze strony Pani Małgorzaty, która zapewniała mi pełne wsparcie na każdym etapie zakupu – zawsze była dostępna mailowo i telefonicznie, cierpliwie i rzeczowo odpowiadając na każde pytanie, od kwestii serwisowych po szczegóły ubezpieczenia, oraz elastycznie wychodząc naprzeciw moim oczekiwaniom. Przykładem może być np. sprawa ogumienia: auto przyjechało z fabryki na oponach letnich pod koniec listopada, w czasie śniegu i mrozów. W wielu salonach jedyną opcją jest ewentualnie dokupienie zimówek albo wielosezonowych i samodzielna sprzedaż opon letnich. Tutaj jednak bez problemu umożliwiono mi wymianę fabrycznych opon na wielosezonowe za niewielką dopłatą, co było dla mnie idealnym rozwiązaniem."
+  },
   {
    "data": "01.12.2026",
    "nazwa": "MADZIA S.",
@@ -1205,7 +1223,7 @@
  "trade_in_crm": {
   "miesiac": "2026-12",
   "biezacy": {
-   "total_leads": 21,
+   "total_leads": 30,
    "ranking": [],
    "wygrane": []
   },
@@ -1292,7 +1310,7 @@
       "10",
       "10",
       "10",
-      "10",
+      "U",
       "",
       "",
       "9",
@@ -1440,7 +1458,7 @@
       "9",
       "9",
       "9",
-      "9",
+      "10",
       "8",
       "",
       "8",
