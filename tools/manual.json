@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 08.12.2026 · Trade-in: CRM Klienci — stan 08.12.2026 (30 leadów w grudniu, żaden nie przypisany do ósemki) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 09.12.2026 · Trade-in: CRM Klienci — stan 09.12.2026 (36 leadów w grudniu, żaden nie przypisany do ósemki) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -1223,7 +1223,7 @@
  "trade_in_crm": {
   "miesiac": "2026-12",
   "biezacy": {
-   "total_leads": 30,
+   "total_leads": 36,
    "ranking": [],
    "wygrane": []
   },
@@ -1310,10 +1310,10 @@
       "10",
       "10",
       "10",
+      "10",
+      "",
+      "",
       "U",
-      "",
-      "",
-      "9",
       "9",
       "9",
       "9",
@@ -1458,7 +1458,7 @@
       "9",
       "9",
       "9",
-      "10",
+      "9",
       "8",
       "",
       "8",
