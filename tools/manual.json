@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 10.12.2026 · Trade-in: CRM Klienci — stan 10.12.2026 (43 leady w grudniu, żaden nie przypisany do ósemki) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 14.12.2026 · Trade-in: CRM Klienci — stan 14.12.2026 (55 leadów w grudniu, 2 u ósemki: Kacper) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -48,7 +48,7 @@
   },
   {
    "name": "Kacper",
-   "trade_in": 0,
+   "trade_in": 2,
    "oferty": 0,
    "klienci": 3,
    "zamowienia": 0,
@@ -205,6 +205,30 @@
  },
  "opinie_poprzedni_raport": "08.12.2026",
  "opinie": [
+  {
+   "data": "09.12.2026",
+   "nazwa": "MICHAŁ C.",
+   "handlowiec": "Małgorzata",
+   "tresc": "Bardzo dziękujemy Pani Małgorzacie za kompleksowe wsparcie w procesie wyboru samochodu. Na uznanie zasługują Jej wysokie kompetencje, profesjonalizm i zaangażowanie. Szczególnie doceniamy fachowe doradztwo, sprawną komunikację, indywidualne podejście do klienta oraz gotowość do pomocy. Zdecydowanie polecamy kontakt z Panią Małgorzatą!"
+  },
+  {
+   "data": "09.12.2026",
+   "nazwa": "DOMINIK P.",
+   "handlowiec": "Małgorzata",
+   "tresc": "Serdecznie polecam Panią Małgorzatę! Pełen profesjonalizm, świetny kontakt, ogromne zaangażowanie i indywidualne podejście do klienta. Cały proces przebiegał w bardzo miłej atmosferze, sprawnie i bez zbędnych komplikacji."
+  },
+  {
+   "data": "09.12.2026",
+   "nazwa": "JACEK",
+   "handlowiec": "",
+   "tresc": "Profesjonalna obsługa z strony Pana Kacpra przy odbiorze samochodu Golfa GTI . Polecam!"
+  },
+  {
+   "data": "07.12.2026",
+   "nazwa": "GRZEGORZ K.",
+   "handlowiec": "Anita",
+   "tresc": "Chciałbym bardzo podziękować Pani Anicie za profesjonalną obsługę, za każdą radę oraz mnóstwo czasu poświęconego przed zakupem auta. Jest Pani odpowiednią osobą na odpowiednim miejscu."
+  },
   {
    "data": "07.12.2026",
    "nazwa": "AGATA H.",
@@ -1223,8 +1247,15 @@
  "trade_in_crm": {
   "miesiac": "2026-12",
   "biezacy": {
-   "total_leads": 43,
-   "ranking": [],
+   "total_leads": 55,
+   "ranking": [
+    {
+     "name": "Kacper",
+     "przekazane": 2,
+     "odkupione": 0,
+     "konwersja": 0
+    }
+   ],
    "wygrane": []
   },
   "poprzedni": {
