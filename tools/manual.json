@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 14.12.2026 · Trade-in: CRM Klienci — stan 14.12.2026 (55 leadów w grudniu, 2 u ósemki: Kacper) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 15.12.2026 · Trade-in: CRM Klienci — stan 15.12.2026 (59 leadów w grudniu, 3 u ósemki: Kacper 2, Małgorzata 1) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -42,7 +42,7 @@
    "klienci": 3,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 11,
+   "traffic": 12,
    "opinie": 0,
    "flota": false
   },
@@ -70,12 +70,12 @@
   },
   {
    "name": "Małgorzata",
-   "trade_in": 0,
+   "trade_in": 1,
    "oferty": 0,
    "klienci": 4,
    "zamowienia": 0,
    "wydania": 0,
-   "traffic": 7,
+   "traffic": 10,
    "opinie": 1,
    "flota": false
   },
@@ -183,7 +183,7 @@
    0,
    0,
    0,
-   0,
+   4,
    0,
    0,
    0,
@@ -203,7 +203,7 @@
    0
   ]
  },
- "opinie_poprzedni_raport": "08.12.2026",
+ "opinie_poprzedni_raport": "10.12.2026",
  "opinie": [
   {
    "data": "09.12.2026",
@@ -1247,11 +1247,17 @@
  "trade_in_crm": {
   "miesiac": "2026-12",
   "biezacy": {
-   "total_leads": 55,
+   "total_leads": 59,
    "ranking": [
     {
      "name": "Kacper",
      "przekazane": 2,
+     "odkupione": 0,
+     "konwersja": 0
+    },
+    {
+     "name": "Małgorzata",
+     "przekazane": 1,
      "odkupione": 0,
      "konwersja": 0
     }
@@ -1276,6 +1282,12 @@
     {
      "name": "Fabian",
      "przekazane": 2,
+     "odkupione": 0,
+     "konwersja": 0
+    },
+    {
+     "name": "Patryk",
+     "przekazane": 1,
      "odkupione": 0,
      "konwersja": 0
     }
