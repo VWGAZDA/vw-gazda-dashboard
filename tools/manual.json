@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 15.12.2026 · Trade-in: CRM Klienci — stan 15.12.2026 (59 leadów w grudniu, 3 u ósemki: Kacper 2, Małgorzata 1) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na 2027 · Informacja Produkcyjna: IH 59/2026, tydzień 46/2026",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026, arkusz uzupełniany częściowo (oferty/zamówienia/wydania nadal zerowe), stan 16.12.2026 · Trade-in: CRM Klienci — stan 16.12.2026 (67 leadów w grudniu, 3 u ósemki: Kacper 2, Małgorzata 1) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany konektorem Arkuszy Google (test niedziel OK); styczeń 2027 pusty — w arkuszu nadal nie ma zakładki na przyszły rok · Opinie Google: 173, ostatnia z 09.12.2026",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -1247,7 +1247,7 @@
  "trade_in_crm": {
   "miesiac": "2026-12",
   "biezacy": {
-   "total_leads": 59,
+   "total_leads": 67,
    "ranking": [
     {
      "name": "Kacper",
@@ -1282,12 +1282,6 @@
     {
      "name": "Fabian",
      "przekazane": 2,
-     "odkupione": 0,
-     "konwersja": 0
-    },
-    {
-     "name": "Patryk",
-     "przekazane": 1,
      "odkupione": 0,
      "konwersja": 0
     }
