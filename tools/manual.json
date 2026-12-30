@@ -7,7 +7,7 @@
   "Tymoteusz",
   "Robert"
  ],
- "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026 (oferty 163, klienci 272, zamówienia 69, wydania 24, ruch 78), stan 29.12.2026 · Trade-in: CRM Klienci — stan 29.12.2026 (95 leadów w grudniu, 4 u ósemki: Kacper 3, Małgorzata 1) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany, styczeń 2027 pusty (brak zakładki w arkuszu)",
+ "zrodla_dodatkowe": "KPI/koniunktura/opinie: arkusz RAPORT (Google Sheets) — grudzień 2026 (oferty 246, klienci 344, zamówienia 82, wydania 70, ruch 86), stan 30.12.2026 · Trade-in: CRM Klienci — stan 30.12.2026 (96 leadów w grudniu, 4 u ósemki: Kacper 3, Małgorzata 1) · Grafik: arkusz GRAFIK — grudzień 2026 odczytany, styczeń 2027 pusty (brak zakładki w arkuszu)",
  "zadania_cele": {
   "Trade-in": 10,
   "Opinie Google": 5
@@ -16,10 +16,10 @@
   {
    "name": "Anita",
    "trade_in": 0,
-   "oferty": 33,
-   "klienci": 47,
-   "zamowienia": 13,
-   "wydania": 5,
+   "oferty": 34,
+   "klienci": 48,
+   "zamowienia": 14,
+   "wydania": 7,
    "traffic": 12,
    "opinie": 1,
    "flota": false
@@ -28,9 +28,9 @@
    "name": "Konrad",
    "trade_in": 0,
    "oferty": 20,
-   "klienci": 26,
-   "zamowienia": 5,
-   "wydania": 3,
+   "klienci": 27,
+   "zamowienia": 6,
+   "wydania": 14,
    "traffic": 13,
    "opinie": 0,
    "flota": false
@@ -38,10 +38,10 @@
   {
    "name": "Oskar",
    "trade_in": 0,
-   "oferty": 20,
-   "klienci": 30,
-   "zamowienia": 14,
-   "wydania": 1,
+   "oferty": 34,
+   "klienci": 37,
+   "zamowienia": 15,
+   "wydania": 6,
    "traffic": 12,
    "opinie": 0,
    "flota": false
@@ -49,43 +49,43 @@
   {
    "name": "Kacper",
    "trade_in": 3,
-   "oferty": 25,
-   "klienci": 51,
-   "zamowienia": 10,
-   "wydania": 6,
-   "traffic": 13,
+   "oferty": 55,
+   "klienci": 73,
+   "zamowienia": 14,
+   "wydania": 16,
+   "traffic": 15,
    "opinie": 2,
    "flota": false
   },
   {
    "name": "Fabian",
    "trade_in": 0,
-   "oferty": 17,
-   "klienci": 41,
+   "oferty": 25,
+   "klienci": 48,
    "zamowienia": 9,
-   "wydania": 1,
-   "traffic": 16,
+   "wydania": 8,
+   "traffic": 18,
    "opinie": 1,
    "flota": false
   },
   {
    "name": "Małgorzata",
    "trade_in": 1,
-   "oferty": 15,
-   "klienci": 53,
-   "zamowienia": 10,
-   "wydania": 3,
-   "traffic": 10,
+   "oferty": 40,
+   "klienci": 81,
+   "zamowienia": 14,
+   "wydania": 11,
+   "traffic": 14,
    "opinie": 1,
    "flota": false
   },
   {
    "name": "Magdalena",
    "trade_in": 0,
-   "oferty": 18,
-   "klienci": 12,
+   "oferty": 21,
+   "klienci": 13,
    "zamowienia": 6,
-   "wydania": 2,
+   "wydania": 4,
    "traffic": 2,
    "opinie": 0,
    "flota": true
@@ -93,10 +93,10 @@
   {
    "name": "Patryk",
    "trade_in": 0,
-   "oferty": 15,
-   "klienci": 12,
-   "zamowienia": 2,
-   "wydania": 3,
+   "oferty": 17,
+   "klienci": 17,
+   "zamowienia": 4,
+   "wydania": 4,
    "traffic": 0,
    "opinie": 0,
    "flota": true
@@ -124,14 +124,14 @@
    1,
    0,
    0,
-   1,
-   1,
+   23,
+   19,
+   23,
    0,
    0,
    0,
    0,
-   0,
-   0,
+   20,
    0,
    0,
    0
@@ -157,14 +157,14 @@
    11,
    5,
    0,
+   21,
+   16,
+   12,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
+   23,
    0,
    0,
    0
@@ -198,12 +198,12 @@
    0,
    0,
    3,
-   0,
+   8,
    0,
    0
   ]
  },
- "opinie_poprzedni_raport": "20.12.2026",
+ "opinie_poprzedni_raport": "27.12.2026",
  "opinie": [
   {
    "data": "09.12.2026",
@@ -1247,7 +1247,7 @@
  "trade_in_crm": {
   "miesiac": "2026-12",
   "biezacy": {
-   "total_leads": 95,
+   "total_leads": 96,
    "ranking": [
     {
      "name": "Kacper",
